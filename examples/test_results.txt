@@ -1,0 +1,19 @@
+test_bad_index (test_quiz_engine.TestQuiz.test_bad_index) ... ok
+test_blank_topic (test_quiz_engine.TestQuiz.test_blank_topic) ... ok
+test_count (test_quiz_engine.TestQuiz.test_count) ... ok
+test_csv (test_quiz_engine.TestQuiz.test_csv) ... ok
+test_csv_injection (test_quiz_engine.TestQuiz.test_csv_injection) ... ok
+test_duplicate_option (test_quiz_engine.TestQuiz.test_duplicate_option) ... ok
+test_duplicate_question (test_quiz_engine.TestQuiz.test_duplicate_question) ... ok
+test_example (test_quiz_engine.TestQuiz.test_example) ... ok
+test_mock_generation (test_quiz_engine.TestQuiz.test_mock_generation) ... ok
+test_retry (test_quiz_engine.TestQuiz.test_retry) ... ok
+test_retry_limit (test_quiz_engine.TestQuiz.test_retry_limit) ... ok
+test_score (test_quiz_engine.TestQuiz.test_score) ... ok
+test_unanswered (test_quiz_engine.TestQuiz.test_unanswered) ... ok
+test_wrong_answers (test_quiz_engine.TestQuiz.test_wrong_answers) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
